@@ -77,3 +77,5 @@ To test against different OAuth servers:
 - Verify that your client ID and secret are correct
 - Ensure the requested scopes are allowed for your client
 - Check that the redirect URI (http://localhost:8080/callback) is registered with your OAuth server
+
+## Testing a PR
